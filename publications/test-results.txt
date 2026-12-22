@@ -1,0 +1,3 @@
+Local reproduction: python -m unittest discover -s tests -v
+V0.1: 8 tests passed; V0.2: 8 tests passed; total 16/16.
+Synthetic planning only; no hardware/MCP execution tested.

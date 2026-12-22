@@ -1,0 +1,27 @@
+flowchart TD
+  subgraph foundation["物质基础层"]
+    N["N · Neural Capacity"] <--> S["S · Structural Intelligence"]
+  end
+  subgraph world["世界接口层"]
+    R["R · World Reachability"] <--> M["M · Multimodal Perception"]
+  end
+  subgraph self["自我主体层"]
+    C["C · Cognitive Architecture"] <--> G["G · Governed Agency"]
+  end
+  foundation <--> world
+  world <--> self
+  C --> State["World State / Belief"]
+  M --> State
+  State --> Registry["Capability Registry & Hypergraph"]
+  Registry --> Planner["Reachability Planner"]
+  Planner --> Compiler["Action IR / Compiler"]
+  Compiler --> Runtime["Harness / Execution Fabric"]
+  Runtime --> Device["Digital & physical bodies"]
+  Device --> Evidence["Independent Evidence Kernel"]
+  Evidence --> State
+  Evidence --> Evolution["Capability Evolution / Memory"]
+  Evolution --> Registry
+  G --> Policy["Independent Policy Kernel"]
+  Policy -. gates .-> Planner
+  Policy -. gates .-> Runtime
+  Policy -. gates .-> Evolution
